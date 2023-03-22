@@ -4,6 +4,14 @@ At present, clawPDF accommodates the commonly used [standard paper sizes](#stand
 
 # Custom Paper Sizes
 
+![Step1](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/CustomPaperSize/CustomPaperSize1.png "Step 1")
+
+![Step2](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/CustomPaperSize/CustomPaperSize2.png "Step 2")
+
+![Step3](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/CustomPaperSize/CustomPaperSize3.png "Step 3")
+
+![Step4](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/CustomPaperSize/CustomPaperSize4.png "Step 4")
+
 # Standard Paper Sizes
 
 - Tabloid
