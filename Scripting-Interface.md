@@ -171,7 +171,7 @@ This method executes a print command on the file specified by the path parameter
 ### void AddFileToQueue(string path)
 This method adds a file directly to the queue without the need for printing. Currently, only .PS files can be added directly.
 
-# Settings
+# [SetProfileSetting](#void-setprofilesettingstring-name-string-value)
 
 | Setting                                                | Type     | Description                                                                                                                                                                                 |
 |--------------------------------------------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
