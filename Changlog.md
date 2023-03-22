@@ -1,3 +1,7 @@
+# v0.8.9 (2023.03.22)
+
+- [feature] Scripting Interface
+
 # v0.8.7 (2023.03.21)
 
 - [feature] Optical Character Recognition (OCR)
