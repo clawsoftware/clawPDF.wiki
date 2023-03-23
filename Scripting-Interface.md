@@ -79,7 +79,7 @@ This method starts the actual conversion and saves the converted file to the spe
 This method starts the actual conversion asynchronously and saves the converted file to the specified location.
 
 ### void SetProfileSetting(string name, string value)
-This method sets a conversion profile property using the specified name and value strings.
+This method sets a conversion profile property using the specified [name and value](#setprofilesetting) strings.
 
 ### string GetProfileSetting(string name)
 This method returns the value of the specified conversion profile property as a string.
