@@ -78,7 +78,7 @@ This method starts the actual conversion and saves the converted file to the spe
 ### FileStream ConvertToFileStream(string fileName)
 This method starts the actual conversion and saves the converted file to a FileStream.
 
-### bool ConvertToFileStream(object fileStream, string fileName)
+### bool ConvertToFileStream(out fileStream, string fileName)
 This method starts the actual conversion and saves the converted file to a FileStream.
 
 ### void ConvertToAsync(string path)
