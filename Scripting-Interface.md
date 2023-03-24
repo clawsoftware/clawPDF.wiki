@@ -75,6 +75,9 @@ This method sets the conversion profile using the specified guid.
 ### void ConvertTo(string path)
 This method starts the actual conversion and saves the converted file to the specified location.
 
+## FileStream ConvertToFileStream(string fileName);
+This method starts the actual conversion and saves the converted file to a FileStream.
+
 ### void ConvertToAsync(string path)
 This method starts the actual conversion asynchronously and saves the converted file to the specified location.
 
