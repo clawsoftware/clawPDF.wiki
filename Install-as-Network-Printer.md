@@ -7,7 +7,7 @@
 > ⚠️ For security reasons, you should always create an account with as few rights as possible.<br>
 > ⚠️ Don't use a domain administrator account!
 2. Log in to the print server with the created account.
-3. Open a Command Prompt as an administrator and execute this command to save the service account user:
+3. Open a Elevated Command Prompt (Run as Administrator) and execute this command to save the service account user:
 ```
 "C:\Program Files (x86)\clawpdf\clawPDF.Bridge.exe" /networkprinter=enable /username=svc_clawpdf [/domain=clawpdf]
 ```
