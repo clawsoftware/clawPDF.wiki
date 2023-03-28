@@ -10,6 +10,10 @@
 ```
 "C:\Program Files (x86)\clawpdf\clawPDF.Bridge.exe" /networkprinter=enable /username=svc_clawpdf [/domain=clawpdf]
 ```
+> ⚠️ For technical reasons, the authentication of the service account is encrypted and stored in the<br>
+> ⚠️ file `C:\Program Files (x86)\clawpdf\NetworkPrinter.bin`. An attacker can decrypt the file if they have local access.<br>
+> ⚠️ Therefore, the network printer functionality should not be operated on a shared user system.<br>
+> ⚠️ As a hardening measure, remove the group `Users` from the file. In upcoming versions, this will be done automatically.<br>
 4. Open clawPDF, go to Profile Settings, and create a profile for the network printer.
 5. Make sure to disable the `Open with standard viewer after conversion` option under Save.
 6. Also, specify a fixed location under Auto-Save, such as a shared folder.
