@@ -4,7 +4,8 @@
 
 1. Create a local account on the print server or a domain account that will act as a service account for clawPDF.
 > ℹ️ The user does NOT have to be an administrator.<br>
-> ⚠️ For security reasons, you should always create an account with as few rights as possible.
+> ⚠️ For security reasons, you should always create an account with as few rights as possible.<br>
+> ⚠️ Don't use a domain administrator account!
 2. Log in to the print server with the created account.
 3. Open a Command Prompt as an administrator and execute this command to save the service account user:
 ```
