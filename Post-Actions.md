@@ -10,7 +10,7 @@ A workflow is to be created, which creates a zip archive from the document(s) af
 
 ## Settings
 
-Specify the following settings in the `Run Script`-Action:
+Specify the following settings in the `Run script`-Action:
 
 - Script File: `C:\Program Files\7-Zip\7z.exe`
 - Additional Script Parameters: `a "C:\Users\clawPDF\Desktop\Actions\Zip\<InputFilename>.zip"`
