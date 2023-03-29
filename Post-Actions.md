@@ -18,7 +18,7 @@ Specify the following settings in the `Run Script`-Action:
 
 ![RunScript](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/RunScript/RunScript.png "Run Script")
 
-- To save the document without displaying a save dialog, you can enable the `Auto Save` setting.
+- To save the document without displaying a save dialog, you can enable the `Auto-Save` setting.
 
 ![AutoSave](https://raw.githubusercontent.com/clawsoftware/clawPDF/master/docs/images/General/AutoSave.png "Auto Save")
 
