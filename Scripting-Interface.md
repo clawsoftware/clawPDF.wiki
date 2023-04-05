@@ -19,6 +19,14 @@ The queue waits for one job to arrive within the specified time limit, returns t
 ### bool WaitForJobs(int jobCount, int timeOut)
 The queue waits for a specified number of jobs to arrive within the specified time limit, returns true if all jobs arrive within the time limit, otherwise false.
 
+### [PrintJob](https://github.com/clawsoftware/clawPDF/wiki/Scripting-Interface#printjob) WaitForFirstJob()
+
+The queue waits for the first job to arrive and returns the [PrintJob](https://github.com/clawsoftware/clawPDF/wiki/Scripting-Interface#printjob) object.
+
+### void SetProfileSetting(string name, string value)
+
+This method sets a conversion profile property for all jobs using the specified [name and value](https://github.com/clawsoftware/clawPDF/wiki/Scripting-Interface#setprofilesetting) strings.
+
 ### int Count
 This property counts the number of current print jobs in the queue.
 
