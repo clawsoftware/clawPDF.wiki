@@ -1,4 +1,4 @@
-## v0.9.1 (2023.04.18)
+# v0.9.1 (2023.04.18)
 
 - [feature] Windows ARM64 support (Surface, Windows on Apple M1/M2/M3)
 - [feature] 256-bit AES encryption
