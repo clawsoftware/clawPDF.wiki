@@ -1,4 +1,12 @@
-# v0.9.0 (28.03.2023)
+## v0.9.1 (2023.04.18)
+
+- [feature] Windows ARM64 support (Surface, Windows on Apple M1/M2/M3)
+- [feature] 256-bit AES encryption
+- [feature] Ask for SMTP e-mail recipient if not specified
+- [feature] Light/Dark Theme
+- [update] iText7
+
+# v0.9.0 (2023.03.28)
 
 - [feature] Network printing support
 - [feature] SVG file support
