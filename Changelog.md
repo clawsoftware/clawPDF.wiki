@@ -1,3 +1,8 @@
+# v0.9.2 (2023.05.01)
+
+- [bugfix] PDF background action
+- [feature] Automatic recipient(s) recognition for email client action
+
 # v0.9.1 (2023.04.18)
 
 - [feature] Windows ARM64 support (Surface, Windows on Apple M1/M2/M3)
