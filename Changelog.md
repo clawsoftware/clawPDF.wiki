@@ -1,3 +1,7 @@
+# v0.9.3 (2023.05.16)
+- [bugfix] Fixed a bug where in some cases only administrators could use the shared network printer function
+- [bugfix] Fixed Windows 7 issues caused since version 0.9.1 
+
 # v0.9.2 (2023.05.01)
 
 - [bugfix] PDF background action
